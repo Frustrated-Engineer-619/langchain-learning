@@ -12,3 +12,6 @@ langchain-community
 pypdf
 bs4
 langchain-text-splitters
+langchain-chroma
+chromadb
+wikipedia
